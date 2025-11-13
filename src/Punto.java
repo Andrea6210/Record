@@ -1,0 +1,1 @@
+public record Punto(String nome, Integer valore){}
